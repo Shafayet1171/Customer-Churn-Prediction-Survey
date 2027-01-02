@@ -1,0 +1,31 @@
+Loading P19 dataset...
+Building the same pipeline as run_p19.py...
+Training XGBoost pipeline...
+XGBoost accuracy: 0.9310
+XGBoost F1-score: 0.7604
+
+Checking against the P19 reproduction result...
+Original P19 accuracy: 0.9310
+Original P19 F1-score: 0.7604
+Performance matches the original P19 reproduction.
+
+Preparing SHAP analysis...
+Calculating SHAP values...
+Saved: /Users/shafayetshahan/Downloads/Customer-Churn-Reproduction/results/shap_feature_importance.csv
+Saved: /Users/shafayetshahan/Downloads/Customer-Churn-Reproduction/figures/shap_summary.png
+Saved: /Users/shafayetshahan/Downloads/Customer-Churn-Reproduction/figures/shap_feature_importance.png
+
+SHAP analysis completed.
+
+Top 10 important features:
+                    feature  mean_absolute_shap_value
+     num__total day minutes                  0.729420
+num__customer service calls                  0.657963
+ cat__international plan_no                  0.619598
+      num__total intl calls                  0.243154
+    cat__voice mail plan_no                  0.235742
+     num__total eve minutes                  0.235643
+    num__total intl minutes                  0.132863
+   num__total night minutes                  0.129062
+             num__area code                  0.098052
+       num__total day calls                  0.053308

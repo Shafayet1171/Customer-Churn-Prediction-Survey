@@ -1,0 +1,10 @@
+dt: accuracy=0.8441, F1=0.5478
+rf: accuracy=0.8411, F1=0.5138
+et: accuracy=0.9070, F1=0.6353
+gb: accuracy=0.9070, F1=0.6900
+xgb: accuracy=0.9310, F1=0.7604
+SoftVoting: accuracy=0.9070, F1=0.6804
+HardVoting: accuracy=0.9040, F1=0.6701
+Stacking: accuracy=0.9160, F1=0.6627
+Saved: /Users/shafayetshahan/Downloads/Customer-Churn-Reproduction/results/p19_results.csv
+Implementation choices: split seed 42 and LogisticRegression meta-learner are explicit reproducibility choices where the article does not fully specify them.
