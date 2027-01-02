@@ -1,0 +1,72 @@
+feature,mean_absolute_shap_value
+num__total day minutes,0.72941965
+num__customer service calls,0.6579631
+cat__international plan_no,0.61959803
+num__total intl calls,0.24315389
+cat__voice mail plan_no,0.23574193
+num__total eve minutes,0.23564294
+num__total intl minutes,0.13286282
+num__total night minutes,0.12906216
+num__area code,0.09805206
+num__total day calls,0.053307597
+cat__state_MT,0.049535383
+num__total day charge,0.047926642
+cat__state_NJ,0.040609833
+num__account length,0.03681963
+cat__state_MI,0.028529601
+num__total night calls,0.02729797
+cat__state_CA,0.026777256
+cat__state_MD,0.025592767
+cat__state_IN,0.024158455
+cat__state_LA,0.023514228
+cat__state_MS,0.021832598
+cat__state_OH,0.020007513
+num__total eve charge,0.018243715
+cat__state_ID,0.017765686
+cat__state_CT,0.015884612
+cat__state_VA,0.014153147
+cat__state_WA,0.013553267
+cat__state_SC,0.012313757
+num__total eve calls,0.012265793
+cat__state_UT,0.011684746
+cat__state_RI,0.01163501
+num__number vmail messages,0.010844067
+cat__state_NM,0.010400869
+cat__state_TX,0.0100574745
+cat__state_ME,0.009915628
+cat__state_MN,0.009690819
+cat__state_HI,0.009506046
+cat__state_NY,0.009222821
+cat__state_NV,0.008807172
+cat__state_NC,0.008657943
+num__total intl charge,0.0072032427
+cat__state_PA,0.0067036613
+cat__state_ND,0.0066994056
+cat__state_NH,0.0059861033
+cat__state_NE,0.004273554
+cat__state_WI,0.003712934
+cat__state_KS,0.0028376891
+cat__state_IL,0.0025486515
+cat__state_AZ,0.0020144747
+cat__state_WV,0.0017650572
+cat__state_FL,0.0017061904
+cat__state_MA,0.0015370324
+cat__state_IA,0.0013138871
+cat__state_OK,0.00086803833
+num__total night charge,0.00081905164
+cat__state_CO,0.0
+cat__state_AR,0.0
+cat__state_DC,0.0
+cat__state_DE,0.0
+cat__state_VT,0.0
+cat__state_GA,0.0
+cat__voice mail plan_yes,0.0
+cat__international plan_yes,0.0
+cat__state_WY,0.0
+cat__state_TN,0.0
+cat__state_SD,0.0
+cat__state_OR,0.0
+cat__state_AL,0.0
+cat__state_KY,0.0
+cat__state_MO,0.0
+cat__state_AK,0.0
